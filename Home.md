@@ -2,10 +2,6 @@
 
 ## Chapter I - The core microbiome of the cryosphere
 
-### 1.2 Data preprocessing
-
-preprocess_16s.py
-
 ### 1.3 Taxonomy analysis
 
 Importation of the Greengenes sequences (v.13_5):
