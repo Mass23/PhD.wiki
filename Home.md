@@ -6,7 +6,8 @@
 
 Studies used: https://docs.google.com/spreadsheets/d/1wFrZF4SUWQxq8TH96O6XcomvVERcof0IpA99XJoZezA/edit#gid=0
 
-> for i in $(cat accessions.txt); do fastq-dump $i --split-files --clip --readids --dumpbase --skip-technical --gzip --origfmt; done
+> for i in $(cat accessions.txt); do prefetch -v $i; done
+> fastq-dump ... --split-files --clip --readids --dumpbase --skip-technical --gzip --origfmt
 
 ### 1.2 Data preprocessing
 
