@@ -6,8 +6,7 @@
 
 Studies used: https://docs.google.com/spreadsheets/d/1wFrZF4SUWQxq8TH96O6XcomvVERcof0IpA99XJoZezA/edit#gid=0
 
-> for i in $(cat accessions.txt); do prefetch -v $i; done
-> fastq-dump ... --split-files --clip --readids --dumpbase --skip-technical --gzip --origfmt
+Raw submitted sequencing files were obtained through the ENA FTP.
 
 ### 1.2 Data preprocessing
 
