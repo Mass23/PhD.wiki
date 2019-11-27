@@ -2,12 +2,6 @@
 
 ## Chapter I - The core microbiome of the cryosphere
 
-### 1.1 Data collection
-
-Studies used: https://docs.google.com/spreadsheets/d/1wFrZF4SUWQxq8TH96O6XcomvVERcof0IpA99XJoZezA/edit#gid=0
-
-Raw submitted sequencing files were obtained through the ENA FTP.
-
 ### 1.2 Data preprocessing
 
 preprocess_16s.py
